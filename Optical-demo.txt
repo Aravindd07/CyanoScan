@@ -1,0 +1,8 @@
+Extract this update into your friend's CyanoScan complete folder alongside START.cmd. Allow replacement of the dashboard files. Restart START.cmd and press Ctrl+F5 on http://127.0.0.1:8000/.
+Choose Image Pair on the dashboard. Select A_before.png and A_after.png from Demo-images. Repeat with B or C. Click a crop in the results table to open the underlying image.
+
+A simulates a dimmer top-left target, B a brighter one and C a noise-only control. The other three targets are controls. Detection varies with the model installed. The crops come from the backend's saved before and after views. Station classifications and cells/mL estimates are unvalidated. Use this demonstration to discuss optical changes only.
+
+TRAIN_OPTICAL.cmd retrains the standalone paired CNN from backend/data/optical_pairs/crops_manifest.csv. Weights and metrics are in backend/models/optical_pairs.npz and optical_pairs.json. The dashboard keeps your friend's current inference path. The included benchmark measures simulated responses only. It has no species or toxin labels.
+
+1,200 grayscale pairs, 48 x 48 pixels, across 100 synthetic sessions. Split by session into 840 training, 180 validation and 180 test pairs. Both classes share the same initial particle generator. A response has a simulated change in local contrast and extra vertical motion. Controls also experience noise, motion and illumination shifts. Parameters are illustrative. The before and after crops use a shared field of view. Each row records the latent simulated change and movement. The generator script reproduces the samples. Original training files use separate names.
