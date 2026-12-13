@@ -1,0 +1,93 @@
+@import '@fontsource/poppins/400.css';
+@import '@fontsource/poppins/500.css';
+@import '@fontsource/poppins/600.css';
+@import '@fontsource/poppins/700.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import 'leaflet/dist/leaflet.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 204 94% 94%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --primary: 224 64% 33%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 214 95% 93%;
+    --secondary-foreground: 224 64% 33%;
+    --muted: 214 32% 91%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 217 91% 60%;
+    --accent-foreground: 222 47% 11%;
+    --destructive: 358 75% 59%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 88%;
+    --input: 214 32% 86%;
+    --ring: 224 64% 33%;
+    --radius: 0.9rem;
+  }
+
+  .dark {
+    --background: 220 55% 10%;
+    --foreground: 214 32% 91%;
+    --card: 220 52% 14%;
+    --card-foreground: 214 32% 91%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 222 47% 11%;
+    --secondary: 220 45% 20%;
+    --secondary-foreground: 214 32% 91%;
+    --muted: 220 40% 20%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 224 64% 33%;
+    --accent-foreground: 214 32% 91%;
+    --destructive: 358 75% 59%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 40% 24%;
+    --input: 220 40% 26%;
+    --ring: 217 91% 60%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-[#E0F2FE] text-[#0F172A] font-sans transition-colors duration-200 dark:bg-[#0B1526] dark:text-[#E2E8F0];
+  }
+}
+
+.cyano-card {
+  @apply bg-white dark:bg-[#111E36] rounded-[22px] shadow-card border border-white/80 dark:border-[#1E3356] transition-colors;
+}
+
+.cyano-pill-tag {
+  @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-semibold bg-[#DBEAFE] text-[#1E3A8A] dark:bg-[#1E3A8A]/40 dark:text-[#93C5FD];
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid #3B82F6;
+  outline-offset: 2px;
+}
+
+/* Leaflet map container tweaks */
+.leaflet-container {
+  font-family: 'Poppins', 'Inter', system-ui, sans-serif;
+  border-radius: 18px;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #1b2b27 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
