@@ -1,0 +1,13 @@
+services:
+  station:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - station-data:/data
+    environment:
+      CYANO_AUTO_DEMO: ${CYANO_AUTO_DEMO:-1}
+      CYANO_EDGE_KEY: ${CYANO_EDGE_KEY:-}
+      CYANO_PASSWORD: ${CYANO_PASSWORD:-}
+volumes:
+  station-data:

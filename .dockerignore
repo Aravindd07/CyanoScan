@@ -1,0 +1,15 @@
+.venv
+.git
+.env
+.env.*
+*.key
+*.pem
+**/__pycache__
+**/node_modules
+backend/data
+CyanoCNN5000/data
+CyanoCNN5000/generated
+ParticleBackup-*
+CNNBackup-*
+runs
+**/*.sqlite*
