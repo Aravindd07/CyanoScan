@@ -1,7 +1,5 @@
 # CyanoScan
 
-**First place · VisionSpark Ideathon 2026 · DSATM class project**
-
 CyanoScan compares two views of a water sample and flags particles whose appearance changes. It lets an operator inspect each match, compare two model outputs and review disagreements. The team built this software prototype to explore a possible optical screen for gas-vesicle-bearing cyanobacteria.
 
 **Scope** — Our demo uses synthetic particles. A flag describes an optical pattern. Species, gas-vesicle collapse, toxin levels and water safety cannot be established from these scores. No physical pressure device is controlled by this software.
